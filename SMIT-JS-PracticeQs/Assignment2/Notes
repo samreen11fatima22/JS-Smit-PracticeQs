@@ -1,0 +1,113 @@
+https://www.asmarterwaytolearn.com/js/3.html
+https://www.asmarterwaytolearn.com/js/4.html
+https://www.asmarterwaytolearn.com/js/5.html
+https://www.asmarterwaytolearn.com/js/6.html
+https://www.asmarterwaytolearn.com/js/7.html
+https://www.asmarterwaytolearn.com/js/8.html
+https://www.asmarterwaytolearn.com/js/9.html
+https://www.asmarterwaytolearn.com/js/10.html
+https://drive.google.com/file/d/1KTe7q5t5kpAAoLmocXsFzxkPBxecd3zf/view?usp=sharing
+https://drive.google.com/file/d/1mM4bAumk4DAcWAkVKuWjWii_KwMTqAA4/view?usp=sharing
+https://drive.google.com/file/d/1RR5-yRKjPZFn2Uet1VCaj9FkScXu5Ysi/view?usp=sharing
+https://drive.google.com/file/d/1Uy3ZyAapWhoZhnURPbckg6tUmIjkF0_f/view?usp=sharing
+Description
+
+This assignment consists of three tasks. You are required to complete all tasks using the concepts covered in Chapters 01 to 10.
+
+
+
+Task 1: Book Exercises:
+Complete all the exercises provided at the end of each chapter in the book.
+Take clear screenshots of the completed exercises.
+Attach the screenshots as proof of completion.
+
+Book Exercises Link:
+https://www.asmarterwaytolearn.com/js/3.html
+https://www.asmarterwaytolearn.com/js/4.html
+
+https://www.asmarterwaytolearn.com/js/5.html
+
+https://www.asmarterwaytolearn.com/js/6.html
+
+https://www.asmarterwaytolearn.com/js/7.html
+
+https://www.asmarterwaytolearn.com/js/8.html
+
+https://www.asmarterwaytolearn.com/js/9.html
+
+https://www.asmarterwaytolearn.com/js/10.html
+
+
+Task 2: Additional Practice Questions:
+I have provided a PDF containing additional JavaScript practice questions.
+
+Instructions:
+
+Create a GitHub repository named JS Practice Questions.
+Create separate folders for each chapter according to the provided PDF (e.g., Chapter 03, Chapter 04, and so on).
+Solve all the questions given in the PDF.
+Place each chapter's solutions inside its respective folder.
+Push your completed work to GitHub.
+
+
+Additional Practice Questions PDF Links:
+
+https://drive.google.com/file/d/1KTe7q5t5kpAAoLmocXsFzxkPBxecd3zf/view?usp=sharing
+
+https://drive.google.com/file/d/1mM4bAumk4DAcWAkVKuWjWii_KwMTqAA4/view?usp=sharing
+
+https://drive.google.com/file/d/1RR5-yRKjPZFn2Uet1VCaj9FkScXu5Ysi/view?usp=sharing
+
+https://drive.google.com/file/d/1Uy3ZyAapWhoZhnURPbckg6tUmIjkF0_f/view?usp=sharing
+
+
+
+Task 3: JavaScript Project – Student Report Card:
+Create a Student Report Card using JavaScript concepts covered in Chapters 01 to 10.
+
+Your task is to create a program that takes a student's information and subject marks and generates a report card.
+
+
+
+Required Information:
+Your program should include the following information:
+
+Student Details:
+
+Student Name
+Class
+Roll Number
+Total Number of Subjects
+Examination Details:
+
+Total Marks
+Individual Subject Marks
+
+
+Report Card Output:
+After processing the student's information, your program should display a report card containing:
+
+Student Name
+Class
+Roll Number
+Total Number of Subjects
+Marks Obtained in Each Subject
+Total Marks Obtained
+Maximum Total Marks
+Percentage
+Examination Result (Pass/Fail)
+
+
+Submission Guidelines
+Before submitting, make sure you have completed all three tasks:
+
+Book exercises completed with screenshots attached.
+All additional practice questions solved and uploaded to GitHub.
+Student Report Card Generator completed.
+
+
+
+
+Notee:
+
+No Google Drive links will be accepted for submission. You must submit your work through the GitHub repository.
