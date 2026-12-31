@@ -1,7 +1,5 @@
-// prompt() gives text. Writing * 1 changes it to a number.
-// console.log() shows the answer in the Console (press F12).
 
-// ========== PART 1: INPUT AND IF ==========
+// PART 1: INPUT AND IF 
 
 // Q1
 var city = prompt("Enter city");
@@ -162,7 +160,7 @@ else if (op === "%") {
   console.log(first % second);
 }
 
-// ========== PART 2: IF ELSE ==========
+// PART 2: IF ELSE 
 
 // Q1 (type one character only)
 var ch = prompt("Type one character");
@@ -250,7 +248,7 @@ else if (time >= 2100 && time <= 2359) {
   console.log("Good night!");
 }
 
-// ========== PART 3: ARRAYS ==========
+// PART 3: ARRAYS
 
 // Q1 and Q2: empty arrays
 var studentNames = [];
@@ -351,4 +349,3 @@ stack.pop();
 console.log("Out: " + stack[0]);
 stack.pop();
 
-// Q15: the dropdown menu is in index.html
